@@ -1,0 +1,16 @@
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local test assets and generated outputs. Keep directory placeholders only.
+data/input/*
+!data/input/.gitkeep
+data/output_ref/*
+!data/output_ref/.gitkeep
+data/output_ref_check/*
+data/compare/*
+!data/compare/.gitkeep
+reports/*.csv
+!reports/.gitkeep

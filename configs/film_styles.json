@@ -1,0 +1,74 @@
+{
+  "classic_chrome": {
+    "description": "Low saturation, cool shadows, restrained contrast.",
+    "rgb_gain_q8": [252, 252, 266],
+    "color_matrix_q8": [
+      [278, -14, -8],
+      [-8, 268, -4],
+      [-6, 10, 252]
+    ],
+    "brightness": -4,
+    "contrast_q8": 276,
+    "saturation_q8": 184,
+    "monochrome_q8": 0,
+    "tone_curve_points": [[0, 8], [32, 28], [96, 92], [160, 165], [224, 228], [255, 248]],
+    "grain_strength": 5,
+    "grain_shadow_q8": 96,
+    "vignette_strength_q8": 22,
+    "grain_seed": 101
+  },
+  "warm_negative": {
+    "description": "Warm color temperature, soft highlights, lifted shadows.",
+    "rgb_gain_q8": [274, 258, 238],
+    "color_matrix_q8": [
+      [270, -4, -10],
+      [-6, 266, -4],
+      [-4, -8, 268]
+    ],
+    "brightness": 2,
+    "contrast_q8": 248,
+    "saturation_q8": 228,
+    "monochrome_q8": 0,
+    "tone_curve_points": [[0, 14], [32, 42], [96, 101], [160, 166], [224, 222], [255, 244]],
+    "grain_strength": 4,
+    "grain_shadow_q8": 80,
+    "vignette_strength_q8": 16,
+    "grain_seed": 202
+  },
+  "vintage_film": {
+    "description": "Faded contrast, yellow-green cast, visible grain.",
+    "rgb_gain_q8": [282, 266, 226],
+    "color_matrix_q8": [
+      [260, 6, -10],
+      [4, 270, -18],
+      [-8, 14, 250]
+    ],
+    "brightness": 6,
+    "contrast_q8": 218,
+    "saturation_q8": 168,
+    "monochrome_q8": 0,
+    "tone_curve_points": [[0, 24], [32, 48], [96, 104], [160, 158], [224, 214], [255, 238]],
+    "grain_strength": 9,
+    "grain_shadow_q8": 144,
+    "vignette_strength_q8": 34,
+    "grain_seed": 303
+  },
+  "mono_high_contrast": {
+    "description": "High contrast monochrome with stronger film grain.",
+    "rgb_gain_q8": [256, 256, 256],
+    "color_matrix_q8": [
+      [256, 0, 0],
+      [0, 256, 0],
+      [0, 0, 256]
+    ],
+    "brightness": -2,
+    "contrast_q8": 328,
+    "saturation_q8": 0,
+    "monochrome_q8": 256,
+    "tone_curve_points": [[0, 2], [32, 18], [96, 82], [160, 178], [224, 238], [255, 255]],
+    "grain_strength": 12,
+    "grain_shadow_q8": 160,
+    "vignette_strength_q8": 26,
+    "grain_seed": 404
+  }
+}
