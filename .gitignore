@@ -13,4 +13,29 @@ data/output_ref_check/*
 data/compare/*
 !data/compare/.gitkeep
 reports/*.csv
+reports/*.json
 !reports/.gitkeep
+
+vectors/generated/*
+!vectors/generated/.gitkeep
+
+sim/*.mem
+sim/*.log
+sim/*.vcd
+sim/*.wdb
+sim/case_config.txt
+!sim/.gitkeep
+
+# Vivado/XSIM local simulation artifacts.
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+webtalk*.jou
+webtalk*.log
+
+# Local Vivado validation copies and temporary project snapshots.
+vivado_validation/
+.vivado_validation*/

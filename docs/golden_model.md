@@ -133,7 +133,9 @@ RGB6 = tone_lut[RGB5]
 ```text
 noise = hash(x, y, seed) - 128
 shadow_weight = 1 + max(0, 160 - Y) * grain_shadow_q8 / 256
-RGB7 = RGB6 + noise * grain_strength * shadow_weight / 128
+scaled = noise * grain_strength * shadow_weight
+delta = round_signed(scaled / 32768)
+RGB7 = RGB6 + delta
 ```
 
 暗角：
